@@ -26,5 +26,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/codebase040808/LeetCode/tree/master/0020-valid-parentheses) |
 | [3894-traffic-signal-color](https://github.com/codebase040808/LeetCode/tree/master/3894-traffic-signal-color) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/codebase040808/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/codebase040808/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
