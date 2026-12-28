@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0905-sort-array-by-parity](https://github.com/codebase040808/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [3842-toggle-light-bulbs](https://github.com/codebase040808/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/codebase040808/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [3842-toggle-light-bulbs](https://github.com/codebase040808/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/codebase040808/LeetCode/tree/master/0905-sort-array-by-parity) |
 <!---LeetCode Topics End-->
