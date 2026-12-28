@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [3842-toggle-light-bulbs](https://github.com/codebase040808/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [3842-toggle-light-bulbs](https://github.com/codebase040808/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codebase040808/LeetCode/tree/master/0020-valid-parentheses) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
