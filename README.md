@@ -48,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0905-sort-array-by-parity](https://github.com/codebase040808/LeetCode/tree/master/0905-sort-array-by-parity) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/codebase040808/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
