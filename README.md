@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/codebase040808/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codebase040808/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/codebase040808/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codebase040808/LeetCode/tree/master/0020-valid-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codebase040808/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/codebase040808/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
